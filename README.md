@@ -12,10 +12,9 @@ Sortify is an intelligent file sorting tool that organizes files by type, date, 
 ## 🧰 Tech Stack
 
 - Python 3.11
-- FastAPI (for API)
-- Tkinter (for GUI)
-- Watchdog (for file monitoring)
-- SQLite (for metadata storage)
+- customtkinter==5.2.2
+- darkdetect==0.8.0
+- packaging==25.0
 
 ## 📦 Installation
 
